@@ -1,0 +1,39 @@
+{
+    "signup": {
+        "name": "Automation Tester",
+        "emailPrefix": "automation",
+        "emailDomain": "example.com",
+        "password": "Testing@123",
+        "interest": "JavaScript",
+        "state": "Kerala",
+        "hobbies": ["Swimming"]
+    },
+
+    "login": {
+        "email": " automation.GPxVOHJNkG@example.com",
+        "password": "Testing@123"
+    },
+
+    "invalidLogin": {
+        "email": "invalid@example.com",
+        "password": "wrongpassword"
+    },
+
+    "course": {
+    "name": "Selenium",
+    "address": "Thrissur, Kerala, India",
+    "phoneNumber": "9876543210",
+    "expectedPrice": "₹1500"
+},
+
+    "practise": {
+    "enabledFieldText": "hello test",
+    "name": "new text"
+},
+
+    "routes": {
+        "signup": "/signup",
+        "login": "/login",
+        "practise": "/practise"
+    }
+}
