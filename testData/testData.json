@@ -19,7 +19,7 @@
         "password": "wrongpassword"
     },
 
-    "course": {
+       "course": {
     "name": "Selenium",
     "address": "Thrissur, Kerala, India",
     "phoneNumber": "9876543210",

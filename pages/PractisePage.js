@@ -136,17 +136,13 @@ export class PractisePage
 
     return message;
 }
-    async dragAndDrop()
-    {
-        await expect(this.dragSource).toBeVisible();
+  async dragAndDrop()
+{
+    await this.dragSource.dragTo(this.dropTarget);
+}
 
-        await expect(this.dropTarget).toBeVisible();
-
-        await this.dragSource.dragTo(this.dropTarget);
-          await this.page.waitForTimeout(7000);
-    }   
-    async verifyDragAndDrop()
-    {
-        await expect(this.dropTarget.locator('#drag1')).toBeVisible();
-    }
+async verifyDragAndDrop()
+{
+    await expect(this.dropTarget.locator('#drag1')).toBeVisible();
+}
 }
